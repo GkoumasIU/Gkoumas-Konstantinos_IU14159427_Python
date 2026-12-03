@@ -4,7 +4,17 @@ Das Programm zeigt den Studienfortschritt für einen einzelnen Studiengang an. E
 
 ## Start unter Windows
 
-Benötigt: Python **3.12** (oder neuer), Internet nur für die einmalige Installation der Bibliothek. In PowerShell oder CMD **im Ordner `Phase3`**:
+**Voraussetzungen:** Windows, Python **3.12 oder neuer** mit Python Launcher (`py`). Beim ersten Start ist eine Internetverbindung erforderlich, damit CustomTkinter installiert werden kann.
+
+**Einfacher Start (empfohlen):**
+
+1. Das Projekt herunterladen bzw. entpacken und den Ordner `Phase3` öffnen.
+2. Die Datei `start_dashboard.bat` per Doppelklick ausführen.
+3. Beim ersten Start wird automatisch eine lokale Python-Umgebung (`.venv`) angelegt und die benötigte Bibliothek installiert. Anschließend öffnet sich das Dashboard.
+
+Die Startdatei muss im selben Ordner wie `main.py` und `requirements.txt` liegen.
+
+**Alternativer manueller Start:** In PowerShell oder CMD im Ordner `Phase3` folgende Befehle eingeben:
 
 ```powershell
 py -3.12 -m venv .venv
@@ -30,7 +40,7 @@ Beim ersten Start wird automatisch eine JSON-Datei mit **fiktiven Beispieldaten*
 
 | Datei | Aufgabe |
 | --- | --- |
-| `main.py` | `DashboardApp`, Einstiegspunkt und Zusammenbau der Teile |
+| `start_dashboard.bat` | Automatischer Start unter Windows, einschließlich Einrichtung der Python-Umgebung |\n| `main.py` | `DashboardApp`, Einstiegspunkt und Zusammenbau der Teile |
 | `modelle.py` | Fachklassen, Enumerationen, Validierung und Berechnungen |
 | `repository.py` | `JsonRepository`: Lesen/Schreiben der JSON-Datei |
 | `controller.py` | `DashboardController`: Steuerung und Datenaufbereitung |
@@ -73,4 +83,12 @@ Die Anwendung dient einem Studienverlauf und einem lokalen Einzelbenutzer. Es gi
 
 ## Veröffentlichung auf GitHub
 
-Für die finale Einreichung muss der Inhalt dieses `Phase3`-Ordners in ein **eigenes GitHub-Repository** hochgeladen werden. Die URL gehört anschließend in die PDF-Installationsanleitung. Die Datei `daten/studium.json` wird per `.gitignore` bewusst nicht hochgeladen, weil sie persönliche Studiendaten enthalten kann.
+Das Projektverzeichnis mit den Ordnern `Phase1`, `Phase2` und `Phase3` wurde in folgendem GitHub-Repository abgelegt:
+
+https://github.com/GkoumasIU/Gkoumas-Konstantinos_IU14159427_Python
+
+Das Repository muss für die prüfende Person zugänglich sein. Bei einem privaten Repository ist eine ausdrückliche Freigabe erforderlich. Alternativ kann das Repository öffentlich gestellt werden.
+
+Die Datei `daten/studium.json` wird per `.gitignore` bewusst nicht hochgeladen, weil sie persönliche Studiendaten enthalten kann. Beim ersten Start erzeugt das Programm selbst eine Datei mit Beispieldaten.
+
+Nach Änderungen am Projekt müssen die Dateien in GitHub Desktop erneut **committet** und per **Push origin** hochgeladen werden.

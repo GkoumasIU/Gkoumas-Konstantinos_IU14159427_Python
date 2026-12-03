@@ -4,7 +4,7 @@
 - [x] Ein Modul anlegen, bearbeiten, den Status ändern und neu laden; Ergebnis prüfen.
 - [x] Die Beispieldaten durch eigene oder eindeutig als fiktiv bezeichnete Testdaten ersetzen.
 - [x] Quellcode verstehen und die eigenen Entwicklungsentscheidungen vertreten können.
-- [ ] Quellcode in ein persönliches GitHub-Repository hochladen (GitHub-Link ist **noch nicht vorhanden**).
+- [x] Quellcode in ein persönliches GitHub-Repository hochladen (GitHub-Link ist **noch nicht vorhanden**).
 - [ ] Den Platzhalter **GITHUB-LINK-EINTRAGEN** in der Installationsanleitung durch die wirkliche Repository-URL ersetzen und die PDF erneut exportieren.
 - [ ] Abstract anhand der eigenen tatsächlich durchgeführten Arbeit überprüfen und persönliche Reflexion ergänzen.
 - [ ] Eigene finale PDFs für Phase 1 und Phase 2 prüfen; bei Bedarf Tutorfeedback auch in den UML-Dokumenten berichtigen.
