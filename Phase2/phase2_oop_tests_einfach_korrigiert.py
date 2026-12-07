@@ -156,11 +156,6 @@ class Studiengang:
 
         return naechste_pruefung
 
-
-# --------------------------------------------------
-# TESTFÄLLE
-# --------------------------------------------------
-
 heute = datetime.date(2026, 10, 27)
 
 pruefung_oop = Pruefungsleistung(
