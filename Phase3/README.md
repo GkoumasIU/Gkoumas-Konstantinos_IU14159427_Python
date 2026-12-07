@@ -38,15 +38,16 @@ Beim ersten Start wird automatisch eine JSON-Datei mit **fiktiven Beispieldaten*
 
 ## Aufbau des Projekts
 
-| Datei | Aufgabe |
-| --- | --- |
-| `start_dashboard.bat` | Automatischer Start unter Windows, einschließlich Einrichtung der Python-Umgebung |\n| `main.py` | `DashboardApp`, Einstiegspunkt und Zusammenbau der Teile |
-| `modelle.py` | Fachklassen, Enumerationen, Validierung und Berechnungen |
-| `repository.py` | `JsonRepository`: Lesen/Schreiben der JSON-Datei |
-| `controller.py` | `DashboardController`: Steuerung und Datenaufbereitung |
-| `oberflaeche.py` | `DashboardView`: CustomTkinter-Oberfläche, Darstellung und Callbacks |
-| `beispieldaten.py` | Fiktive Anfangsdaten |
-| `tests/test_dashboard.py` | Automatisierte Tests ohne grafische Oberfläche |
+| Datei                     | Aufgabe                                                                           |
+| ------------------------- | --------------------------------------------------------------------------------- |
+| `start_dashboard.bat`     | Automatischer Start unter Windows, einschließlich Einrichtung der Python-Umgebung |
+| `modelle.py`              | Fachklassen, Enumerationen, Validierung und Berechnungen                          |
+| `repository.py`           | `JsonRepository`: Lesen/Schreiben der JSON-Datei                                  |
+| `controller.py`           | `DashboardController`: Steuerung und Datenaufbereitung                            |
+| `oberflaeche.py`          | `DashboardView`: CustomTkinter-Oberfläche, Darstellung und Callbacks              |
+| `beispieldaten.py`        | Fiktive Anfangsdaten                                                              |
+| `tests/test_dashboard.py` | Automatisierte Tests ohne grafische Oberfläche                                    |
+| `main.py`                 | `DashboardApp`, Einstiegspunkt und Zusammenbau der Teile                          |
 
 Die Fachklassen sind `Studiengang`, `Semester`, `Modul` und `Pruefungsleistung` (`Prüfungsleistung` im UML-Diagramm). `ModulStatus`, `PruefungsStatus`, `Pruefungsart` und `Abschlussart` sind `Enum`-Klassen. Es werden bewusst keine abstrakten Basisklassen, Data Classes oder komplexen Frameworks eingesetzt.
 
