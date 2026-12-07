@@ -1,5 +1,3 @@
-"""Verbindet Oberfläche, fachliche Klassen und JSON-Speicherung."""
-
 import datetime
 import json
 

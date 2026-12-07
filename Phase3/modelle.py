@@ -1,33 +1,22 @@
-"""Fachliche Klassen für das Studien-Dashboard.
-
-Die Berechnungen liegen bei den Objekten, zu denen die Daten gehören.
-Die Oberfläche und das Lesen von Dateien sind hier bewusst nicht enthalten.
-"""
-
 import datetime
 from enum import Enum
-
 
 class Abschlussart(Enum):
     BACHELOR = "Bachelor"
     MASTER = "Master"
 
-
 class Pruefungsart(Enum):
     KLAUSUR = "Klausur"
     ABGABE = "Abgabe"
-
 
 class PruefungsStatus(Enum):
     OFFEN = "Offen"
     BESTANDEN = "Bestanden"
     NICHT_BESTANDEN = "Nicht bestanden"
 
-
 class ModulStatus(Enum):
     OFFEN = "Offen"
     ABGESCHLOSSEN = "Abgeschlossen"
-
 
 class Pruefungsleistung:
     def __init__(self, bezeichnung, art, status, termin=None, note=None):
@@ -80,7 +69,6 @@ class Pruefungsleistung:
         if heute is None:
             heute = datetime.date.today()
         return (self.termin - heute).days
-
 
 class Modul:
     def __init__(self, titel, ects, pruefung):
@@ -146,7 +134,6 @@ class Semester:
             if modul.istAbgeschlossen():
                 summe += modul.ects
         return summe
-
 
 class Studiengang:
     def __init__(self, name, abschluss, gesamtECTS, regelSemester, zielNotenschnitt):

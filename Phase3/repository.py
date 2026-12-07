@@ -1,5 +1,3 @@
-"""Einfaches Speichern und Laden des Studiengangs in einer JSON-Datei."""
-
 import datetime
 import json
 import os
@@ -8,7 +6,6 @@ from modelle import (
     Abschlussart, Modul, Pruefungsart, Pruefungsleistung,
     PruefungsStatus, Semester, Studiengang
 )
-
 
 class JsonRepository:
     def __init__(self, dateipfad):

@@ -1,15 +1,8 @@
-"""Startpunkt für das Studien-Dashboard.
-
-Start: python main.py
-Test ohne grafische Oberfläche: python main.py --check
-"""
-
 import os
 import sys
 
 from controller import DashboardController
 from repository import JsonRepository
-
 
 class DashboardApp:
     def __init__(self):
@@ -24,7 +17,6 @@ class DashboardApp:
         self.controller.verbindeView(view)
         self.controller.aktualisiereDashboard()
         view.mainloop()
-
 
 if __name__ == "__main__":
     app = DashboardApp()

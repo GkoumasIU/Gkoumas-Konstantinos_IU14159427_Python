@@ -1,9 +1,3 @@
-"""Benutzeroberfläche des Dashboards mit CustomTkinter.
-
-Die View zeigt nur übergebene Daten an und sendet Aktionen per Callback.
-Fachliche Berechnungen und Dateizugriffe sind nicht Aufgabe dieser Klasse.
-"""
-
 import tkinter.messagebox as messagebox
 import customtkinter as ctk
 
@@ -15,7 +9,6 @@ KARTE = "#1B2638"
 AKZENT = "#42D3A4"
 HELL = "#EFF4FA"
 GRAU = "#9FAFC4"
-
 
 class DashboardView(ctk.CTk):
     def __init__(self):
